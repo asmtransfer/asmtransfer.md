@@ -156,8 +156,8 @@ function initializeTransferSite() {
     fill(from,origins,'Выберите город');
     from.onchange=()=>{fromSearch.value=from.value;updateDestination()};
     to.onchange=()=>{toSearch.value=to.value;showPrice()};
-    fromSearch.oninput=()=>{fill(from,origins,'Выберите город',fromSearch.value);const exact=origins.find(c=>c.toLocaleLowerCase('ru')===fromSearch.value.trim().toLocaleLowerCase('ru'));if(exact){from.value=exact;updateDestination()}};
-    toSearch.oninput=()=>{const destinations=sortCities(routes.filter(r=>r[0]===from.value).map(r=>r[1]));fill(to,destinations,'Выберите направление',toSearch.value);const exact=destinations.find(c=>c.toLocaleLowerCase('ru')===toSearch.value.trim().toLocaleLowerCase('ru'));if(exact){to.value=exact;showPrice()}};
+    fromSearch.oninput=()=>{fill(from,origins,'Выберите город',fromSearch.value);const exact=origins.find(c=>c.toLocaleLowerCase('ru')===fromSearch.value.trim().toLocaleLowerCase('ru'));if(exact){from.value=exact;updateDestination()}else if(!from.value){updateDestination()}};
+    toSearch.oninput=()=>{const destinations=sortCities(routes.filter(r=>r[0]===from.value).map(r=>r[1]));fill(to,destinations,'Выберите направление',toSearch.value);const exact=destinations.find(c=>c.toLocaleLowerCase('ru')===toSearch.value.trim().toLocaleLowerCase('ru'));if(exact){to.value=exact;showPrice()}else if(!to.value){reset()}};
     swap.onclick=()=>{if(!from.value||!to.value){hint.style.display='block';hint.textContent='Сначала выберите оба города.';return}const oldFrom=from.value,oldTo=to.value;fill(from,origins,'Выберите город');from.value=oldTo;fromSearch.value=oldTo;updateDestination();to.value=oldFrom;toSearch.value=oldFrom;showPrice()};
 
     const promo=document.createElement('section'); promo.className='promo-section'; promo.innerHTML=`<div><div class="eyebrow">Раннее бронирование</div><h3>ПЛАНИРУЕТЕ ЗАРАНЕЕ? <span>−50 руб. ПМР</span></h3><p>Забронируйте поездку заранее и получите скидку 50 руб. ПМР. Учитываем 7 календарных дней, включая день бронирования и день поездки.</p></div><a class="btn" href="#quick-booking">Забронировать заранее</a>`; calc.insertAdjacentElement('afterend',promo);
