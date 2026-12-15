@@ -16,7 +16,7 @@
     if (!anchor) return;
     var method = methodFor(anchor.getAttribute('href') || '');
     if (!method) return;
-    var zone = anchor.closest('.asm-booking-bar') ? 'route_top' : anchor.closest('.contact') ? 'contacts' : anchor.closest('header') ? 'header' : 'content';
+    var zone = anchor.closest('.calculator-section') ? 'calculator' : anchor.closest('.sticky-actions') ? 'sticky_bar' : anchor.closest('.hero') ? 'hero' : anchor.closest('#international-booking') ? 'international_booking' : anchor.closest('.asm-booking-bar') ? 'route_top' : anchor.closest('.contact') ? 'contacts' : anchor.closest('header') ? 'header' : 'content';
     var canonical = document.querySelector('link[rel="canonical"]');
     var page = canonical ? new URL(canonical.href).pathname : location.pathname;
     var data = {contact_method: method, page_path: page, placement: zone};
