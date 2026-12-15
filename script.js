@@ -7,7 +7,7 @@
   }
 
   var core=document.createElement('script');
-  core.src='/script-original.js?v=20261207-tariffs';
+  core.src='/script-original.js?v=20261215-booking';
   core.onload=loadEnhancements;
   document.head.appendChild(core);
 })();
