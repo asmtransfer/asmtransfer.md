@@ -7,7 +7,7 @@
   }
 
   var core=document.createElement('script');
-  core.src='/script-original.js?v=20261215-booking';
+  core.src='/script-original.js?v=20261215-accessibility';
   core.onload=loadEnhancements;
   document.head.appendChild(core);
 })();
