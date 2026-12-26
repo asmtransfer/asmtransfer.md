@@ -138,7 +138,7 @@
   </url>
   <url>
     <loc>https://asmtransfer.md/ro/transfery-po-moldove/</loc>
-    <lastmod>2026-11-19</lastmod>
+    <lastmod>2026-12-26</lastmod>
   </url>
   <url>
     <loc>https://asmtransfer.md/ro/taxi-bendery-kishinev/</loc>
@@ -218,7 +218,7 @@
   </url>
   <url>
     <loc>https://asmtransfer.md/en/transfery-po-moldove/</loc>
-    <lastmod>2026-11-19</lastmod>
+    <lastmod>2026-12-26</lastmod>
   </url>
   <url>
     <loc>https://asmtransfer.md/en/taxi-bendery-kishinev/</loc>
@@ -466,9 +466,9 @@
 <url><loc>https://asmtransfer.md/guide/transnistria-travel-documents/</loc><lastmod>2026-12-14</lastmod></url>
 <url><loc>https://asmtransfer.md/en/guide/transnistria-travel-documents/</loc><lastmod>2026-12-14</lastmod></url>
 <url><loc>https://asmtransfer.md/ro/guide/transnistria-travel-documents/</loc><lastmod>2026-12-14</lastmod></url>
-<url><loc>https://asmtransfer.md/guide/tiraspol-bender-day-trip/</loc><lastmod>2026-12-14</lastmod></url>
-<url><loc>https://asmtransfer.md/en/guide/tiraspol-bender-day-trip/</loc><lastmod>2026-12-14</lastmod></url>
-<url><loc>https://asmtransfer.md/ro/guide/tiraspol-bender-day-trip/</loc><lastmod>2026-12-14</lastmod></url>
+<url><loc>https://asmtransfer.md/guide/tiraspol-bender-day-trip/</loc><lastmod>2026-12-26</lastmod></url>
+<url><loc>https://asmtransfer.md/en/guide/tiraspol-bender-day-trip/</loc><lastmod>2026-12-26</lastmod></url>
+<url><loc>https://asmtransfer.md/ro/guide/tiraspol-bender-day-trip/</loc><lastmod>2026-12-26</lastmod></url>
 <url><loc>https://asmtransfer.md/guide/book-transfer/</loc><lastmod>2026-12-14</lastmod></url>
 <url><loc>https://asmtransfer.md/en/guide/book-transfer/</loc><lastmod>2026-12-17</lastmod></url>
 <url><loc>https://asmtransfer.md/ro/guide/book-transfer/</loc><lastmod>2026-12-17</lastmod></url>
@@ -503,5 +503,13 @@
 <url><loc>https://asmtransfer.md/en/guide/taxi-without-local-sim/</loc><lastmod>2026-12-15</lastmod></url>
 <url><loc>https://asmtransfer.md/ro/guide/taxi-without-local-sim/</loc><lastmod>2026-12-15</lastmod></url>
 <url><loc>https://asmtransfer.md/it/guide/taxi-without-local-sim/</loc><lastmod>2026-12-15</lastmod></url>
-<url><loc>https://asmtransfer.md/transfer-odessa/</loc><lastmod>2026-12-17</lastmod></url>
+<url><loc>https://asmtransfer.md/transfer-odessa/</loc><lastmod>2026-12-26</lastmod></url>
+  <url>
+    <loc>https://asmtransfer.md/en/transfer-odessa/</loc>
+    <lastmod>2026-12-26</lastmod>
+  </url>
+  <url>
+    <loc>https://asmtransfer.md/ro/transfer-odessa/</loc>
+    <lastmod>2026-12-26</lastmod>
+  </url>
 </urlset>
